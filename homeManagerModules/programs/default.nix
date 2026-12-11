@@ -7,6 +7,7 @@
     ./wezterm
     ./firefox.nix
     ./hyprland.nix
+    ./umu.nix
   ];
   programs = {
     gpg.enable = true;
