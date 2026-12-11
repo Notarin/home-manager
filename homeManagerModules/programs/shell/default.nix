@@ -22,6 +22,7 @@
       pkgs.comma
       #pkgs.gomuks # TODO: replace gomuks with a new client.
       pkgs.killall
+      pkgs.sops
     ]
     ++ lib.optional (config.host == "uriel") self.packages.${pkgs.stdenv.system}.snix-cli;
   programs = {
